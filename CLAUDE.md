@@ -126,3 +126,7 @@ in `Tests/Runtime/Observable/Helpers/`.
 - Parent framework CLAUDE.md: `../../../../CLAUDE.md` (relative to this
   file, resolves to `Projects/Aspid.MVVM/CLAUDE.md`) — Aspid.MVVM-wide
   context and conventions.
+
+## Pull requests
+
+Follow the Codex review procedure in [AGENTS.md](AGENTS.md#codex-review-before-merge) before merging any PR.
